@@ -65,7 +65,7 @@ Quer ler o script antes? [Mac e Linux](https://getowncut.com/instalar.sh) · [Wi
 |---|---|
 | **Computador** | Mac com chip Apple e macOS 15 ou mais novo, Windows 10 ou 11 de 64 bits, ou Ubuntu 22.04 ou mais novo de 64 bits |
 | **Claude ou ChatGPT** | Claude Pro, ChatGPT Plus ou um plano acima, pago à parte |
-| **Licença do Owncut** | R$ 97 por ano, com 7 dias de garantia. [Assine no site](https://getowncut.com/pt?utm_source=github&utm_medium=readme&utm_campaign=owncut-mcp) |
+| **Licença do Owncut** | Vitalícia: você paga uma vez, com 7 dias de garantia. [Veja o preço no site](https://getowncut.com/pt?utm_source=github&utm_medium=readme&utm_campaign=owncut-mcp) |
 
 Os detalhes e o tamanho do download estão em [prepare o computador](https://getowncut.com/pt/docs/antes-de-comecar/).
 

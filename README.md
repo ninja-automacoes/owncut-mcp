@@ -117,6 +117,13 @@ edita a minha gravação no estilo deste outro vídeo
 - [Deu erro](https://getowncut.com/pt/docs/deu-erro/): a mensagem que apareceu e o que fazer
 - [Guias](https://getowncut.com/pt/docs/guias/): edição de vídeo com o Claude e com o ChatGPT
 
+## Onde conferir
+
+- **Registro oficial de MCP:** [com.getowncut/owncut](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.getowncut/owncut), com o domínio getowncut.com confirmado
+- **Glama:** [ficha do Owncut](https://glama.ai/mcp/servers/ninja-automacoes/owncut-mcp)
+- **Instalador:** dá pra ler o script inteiro, no [Mac e Linux](https://getowncut.com/instalar.sh) ou no [Windows](https://getowncut.com/instalar.ps1). Ele só instala se a assinatura e a soma do pacote baterem
+- **Conexão do site:** nota A+ no [teste da SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=getowncut.com), em 29/12/2026. Ela avalia só a conexão, e não o programa
+
 ## Quem faz
 
 O Owncut é do **Matheus Pessoa, o Ninja das Automações**, do [YouTube](https://www.youtube.com/@ninja.automacoes) e do [Instagram](https://www.instagram.com/ninja.automacoes/). Suporte: suporte@getowncut.com.

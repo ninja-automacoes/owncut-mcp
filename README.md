@@ -14,7 +14,7 @@
     <img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" alt="Ubuntu">
   </p>
   <p><a href="https://getowncut.com/pt?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=owncut-mcp"><img src="https://img.shields.io/badge/Conhecer%20o%20Owncut-0640FB?style=for-the-badge" alt="Conhecer o Owncut" height="38"></a></p>
-  <p><a href="#como-funciona">Como funciona</a> · <a href="#os-formatos">Formatos</a> · <a href="#como-instalar">Instalar</a> · <a href="#pedidos-prontos">Pedidos prontos</a> · <a href="#dúvidas">Dúvidas</a> · <a href="https://getowncut.com/pt/docs/">Documentação</a></p>
+  <p><a href="#como-funciona">Como funciona</a> · <a href="#os-formatos">Formatos</a> · <a href="#como-instalar">Instalar</a> · <a href="#pedidos-prontos">Pedidos prontos</a> · <a href="#dúvidas">Dúvidas</a> · <a href="https://getowncut.com/pt/docs/">Documentação</a> · <a href="https://getowncut.com/en">English</a></p>
 </div>
 
 <p align="center"><img src="imagens/antes-e-depois.webp" alt="Gravações em preto e branco passam por uma linha vermelha e viram vídeos editados, com cor, legenda e efeitos" width="100%"></p>
@@ -23,7 +23,7 @@
 
 1. **Mande a gravação.** Arraste o vídeo pra conversa e escreva `edita esse vídeo pra Reel em tela dividida`.
 2. **O agente lê a sua fala.** O Owncut transcreve o vídeo e corta as pausas. O Claude ou o ChatGPT desenha as cenas a partir do que você disse.
-3. **Aprove as cenas.** Você vê uma imagem com todas, numeradas, e pede mudança pelo número.
+3. **Aprove as cenas.** Você recebe o link de uma página com todas. Aprove, reprove ou escreva o que mudar, clique em "Copiar revisão" e cole na conversa.
 4. **Receba o vídeo.** O Owncut monta o `video-final.mp4`. A sua gravação original não muda.
 
 <p align="center"><img src="imagens/gravacao-e-edicao.webp" alt="À esquerda, a gravação. À direita, o mesmo trecho editado em tela dividida, com título, cena animada e legenda" width="560"><br><sub>A gravação e o mesmo trecho editado pelo Owncut.</sub></p>

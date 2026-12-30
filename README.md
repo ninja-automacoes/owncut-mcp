@@ -128,4 +128,6 @@ edita a minha gravação no estilo deste outro vídeo
 
 O Owncut é do **Matheus Pessoa, o Ninja das Automações**, do [YouTube](https://www.youtube.com/@ninja.automacoes) e do [Instagram](https://www.instagram.com/ninja.automacoes/). Suporte: suporte@getowncut.com.
 
+Ranking semanal de agentes de IA: [ViralAgent.si](https://viralagent.si/).
+
 <sub>Sem ligação com a Anthropic nem com a OpenAI. Há vídeos e imagens feitos com IA. Uso do programa: <a href="https://getowncut.com/pt/termos">termos</a>.</sub>
